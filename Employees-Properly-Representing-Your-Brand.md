@@ -24,7 +24,7 @@ How to ensure more consistent representation
 
 As a new establishment, you should have your trademark that tells your vision, mission, and values, turn it into a design that your consumers easy to recognize.
 
-### Issue plethora of free invoice templates
+### Issue [plethora of free invoice templates](https://www.agilitypr.com/pr-news/public-relations/how-to-ensure-your-employees-properly-represent-your-brand/)
 
 As a business owner, it is best to issue a free marketing plan template and information guide to smoothen communications in other platforms.
 
